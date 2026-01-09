@@ -1,6 +1,6 @@
 # 🏛️ Stylized 3D Scene – Blender Project
 
-### 🔥 Project Preview  
+
 ![Preview](https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExcGd3bTFkbzNjenh1cW13dXZ5b3plcXdnamdncHV1bXFkcnB2NnZuaiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/WRiWceCu5uFJvY3BGx/giphy.gif)
 
 ---
