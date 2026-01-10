@@ -20,7 +20,7 @@ To build this project, I performed the following steps:
 - Research & moodboard building  
 - Low and mid-poly modeling using Blender modifiers  
 - UV unwrapping and clean topology  
-- Procedural and/or PBR texturing  
+- Procedural and exturing  
 - Node-based shading  
 - Camera 
 - Animation
