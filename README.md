@@ -22,7 +22,7 @@ To build this project, I performed the following steps:
 - UV unwrapping and clean topology  
 - Procedural and/or PBR texturing  
 - Node-based shading  
-- Optional camera
+- Camera 
 - Animation
 - Final rendering
 
